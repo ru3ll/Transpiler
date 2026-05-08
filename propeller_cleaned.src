@@ -58,15 +58,10 @@ WAIT SEC 7.5
 ; Welding strategy: ALTERNATING (A->B, B->A, A->B...)
 ; Travel Z-lift: 10.0mm (prevents scratching welded beads)
 ; Travel stabilization delay: 5.0s (wait after travel before Z lowers)
-;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
-WAIT SEC 30
-WAIT FOR TEMP_VAR
-WAIT SEC 30
-; Lower Z back to weld height
-LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 1
 OFFSET_POS = {X 0.000, Y 0.000, Z 2.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -2980,6 +2975,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 3
 OFFSET_POS = {X 0.026, Y 1.058, Z 5.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -5423,6 +5419,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 5
 OFFSET_POS = {X 0.006, Y 2.115, Z 7.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -7816,6 +7813,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 7
 OFFSET_POS = {X -0.065, Y 3.171, Z 10.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -10249,6 +10247,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 9
 OFFSET_POS = {X -0.178, Y 4.222, Z 12.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -12612,6 +12611,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 11
 OFFSET_POS = {X -0.342, Y 5.267, Z 15.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -14595,6 +14595,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 13
 OFFSET_POS = {X -0.552, Y 6.304, Z 17.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -16718,6 +16719,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 15
 OFFSET_POS = {X -0.808, Y 7.330, Z 20.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -19091,6 +19093,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 17
 OFFSET_POS = {X -1.110, Y 8.344, Z 22.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -21204,6 +21207,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 19
 OFFSET_POS = {X -1.457, Y 9.343, Z 25.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -23107,6 +23111,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 21
 OFFSET_POS = {X -1.848, Y 10.326, Z 27.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -25230,6 +25235,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 23
 OFFSET_POS = {X -2.283, Y 11.290, Z 30.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -27453,6 +27459,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 25
 OFFSET_POS = {X -2.761, Y 12.234, Z 32.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -29446,6 +29453,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 27
 OFFSET_POS = {X -3.281, Y 13.155, Z 35.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -31359,6 +31367,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 29
 OFFSET_POS = {X -3.842, Y 14.052, Z 37.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -33482,6 +33491,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 31
 OFFSET_POS = {X -4.442, Y 14.923, Z 40.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -35665,6 +35675,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 33
 OFFSET_POS = {X -5.080, Y 15.766, Z 42.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -37628,6 +37639,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 35
 OFFSET_POS = {X -5.757, Y 16.579, Z 45.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -39671,6 +39683,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 37
 OFFSET_POS = {X -6.468, Y 17.362, Z 47.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -41744,6 +41757,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 39
 OFFSET_POS = {X -7.213, Y 18.112, Z 50.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -44047,6 +44061,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 41
 OFFSET_POS = {X -7.995, Y 18.825, Z 52.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -46240,6 +46255,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 43
 OFFSET_POS = {X -8.803, Y 19.507, Z 55.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -48533,6 +48549,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 45
 OFFSET_POS = {X -9.644, Y 20.149, Z 57.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -51296,6 +51313,7 @@ LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
+; Layer index: 47
 OFFSET_POS = {X -10.512, Y 20.754, Z 60.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X

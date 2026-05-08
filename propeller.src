@@ -61,9 +61,7 @@ WAIT SEC 7.5
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:2.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 1
 OFFSET_POS = {X 0.000, Y 0.000, Z 5.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -3017,12 +3015,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 3
 OFFSET_POS = {X -75.370, Y -86.348, Z 2.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -5506,12 +5508,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:7.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 5
 OFFSET_POS = {X -87.265, Y -59.991, Z 5.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -7945,12 +7951,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:10
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 7
 OFFSET_POS = {X -75.345, Y -86.327, Z 7.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -10424,12 +10434,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:12.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 9
 OFFSET_POS = {X -75.359, Y -86.352, Z 10.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -12833,12 +12847,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:15
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 11
 OFFSET_POS = {X -87.262, Y -60.001, Z 12.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -14862,12 +14880,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:17.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 13
 OFFSET_POS = {X -75.356, Y -86.357, Z 15.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -17031,12 +17053,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:20
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 15
 OFFSET_POS = {X -75.359, Y -86.356, Z 17.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -19450,12 +19476,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:22.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 17
 OFFSET_POS = {X -75.359, Y -86.356, Z 20.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -21609,12 +21639,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:25
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 19
 OFFSET_POS = {X -75.350, Y -86.352, Z 22.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -23558,12 +23592,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:27.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 21
 OFFSET_POS = {X -89.778, Y -65.222, Z 25.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -25727,12 +25765,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:30
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 23
 OFFSET_POS = {X -64.290, Y -83.525, Z 27.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -27996,12 +28038,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:32.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 25
 OFFSET_POS = {X -89.779, Y -65.218, Z 30.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -30035,12 +30081,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:35
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 27
 OFFSET_POS = {X -90.307, Y -68.076, Z 32.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -31994,12 +32044,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:37.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 29
 OFFSET_POS = {X -64.292, Y -83.528, Z 35.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -34163,12 +34217,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:40
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 31
 OFFSET_POS = {X -90.305, Y -68.085, Z 37.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -36392,12 +36450,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:42.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 33
 OFFSET_POS = {X -90.297, Y -68.086, Z 40.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -38401,12 +38463,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:45
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 35
 OFFSET_POS = {X -90.320, Y -68.082, Z 42.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -40490,12 +40556,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:47.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 37
 OFFSET_POS = {X -90.298, Y -68.087, Z 45.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -42609,12 +42679,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:50
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 39
 OFFSET_POS = {X -89.869, Y -73.857, Z 47.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -44958,12 +45032,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:52.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 41
 OFFSET_POS = {X -88.901, Y -76.652, Z 50.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -47197,12 +47275,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:55
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 43
 OFFSET_POS = {X -89.872, Y -73.859, Z 52.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -49536,12 +49618,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:57.5
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 45
 OFFSET_POS = {X -89.891, Y -73.862, Z 55.000, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
@@ -52345,12 +52431,16 @@ WAIT SEC 0.200
 LIN_REL {Z 10.0}
 ; Stabilization delay - ensures travel motion completes before Z lowers
 WAIT SEC 5.0
+;Waiting for TEMP_VAR to go high indicating temperature reached before next layer
+WAIT SEC 30
+WAIT FOR TEMP_VAR
+WAIT SEC 30
+; Lower Z back to weld height
+LIN_REL {Z -10.0}
 ; ;LAYER_CHANGE
 ; Reset TEMP_VAR at the start of this layer
 TEMP_VAR = FALSE
-; ;Z:60
-; Reset TEMP_VAR at the start of this layer
-TEMP_VAR = FALSE
+; Layer index: 47
 OFFSET_POS = {X -89.871, Y -73.865, Z 57.500, A 0, B 0, C 0}
 TARGET_POS = TAUGHT_START
 TARGET_POS.X = TAUGHT_START.X + OFFSET_POS.X
