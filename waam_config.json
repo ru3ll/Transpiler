@@ -3,10 +3,10 @@
         "reach": 900,
         "payload": 6,
         "max_tcp_speed": 0.3,
-        "default_travel_speed": 0.0099,
-        "default_weld_speed": 0.0099,
+        "default_travel_speed": 0.008,
+        "default_weld_speed": 0.008,
         "min_weld_speed": 0.003,
-        "max_weld_speed": 0.0099
+        "max_weld_speed": 0.008
     },
     "prusa_origin": {"x": 0, "y": 0, "z": 0},
     "taught_start_position": {
@@ -14,8 +14,8 @@
         "safety_delay_seconds": 7.5
     },
     "waam_params": {
-        "delay_type": "time",  
-        "welding_strategy": "unidirectional",
+        "delay_type": "temp",  
+        "welding_strategy": "alternating",
         "travel_z_lift": 10,
         "travel_stabilization_delay": 5.0,
         "pre_weld_delay": 0.0,
